@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+     <header>
+        <nav>
+            <div class="logo" style="font-size: xx-large;" style="position: fixed;">Click Cart</div>
+            <input type="text" placeholder="Search" style="font-size: larger; padding: 5px; width: 60vh;">
+            <div class="nav-links">
+                <a href="2.html" style="color: black;">Product  </a>
+                <a href="Gadgets.html" style="color: black;">Gadgets</a>
+                <a href="Food.html" style="color: black;">Cafe</a>
+                <a href="Clothing.html" style="color: black;">Clothing</a>
+                <a href="jewellery.html" style="color: black;">Accessories</a>
+                <a href="Kitchen.html" style="color: black;">Kitchen appliances</a>
+                <a href="logout.html" style="color: black;">Logout </a>   
+            <a href="cart.html">🛒</a>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="product">
+    <img src="comb.jpg" alt="" width="300" height="300">
+    <center><p>Hair Brush</p>
+        $14.22</center>
+    <button onclick="addToCart('Hair Brush',14.22,'comb.jpg')">Add to cart</button>
+    </div>
+
+    <div class="product">
+    <img src="Rings.jpg" alt=""width="300"height="300">
+    <center><p>Rings</p> 
+$10</center>
+<button onclick="addToCart('Rings',10,'Rings.jpg')">Add to cart</button>
+</div>
+
+
+<div class="product">
+    <img src="10.jpg" alt=""width="300"height="300">
+    <center><p>Dyson</p> 
+$3000</center>
+<button onclick="addToCart('Dyson',3000,'10.jpg')">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="12.jpg" alt=""width="300"height="300">
+    <center><p>Earings</p> 
+$20</center>
+<button  onclick="addToCart('Earings',20,'12.jpg')">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="13.jpg" alt=""width="300"height="300">
+    <center><p>Necklace</p> 
+$6</center>
+<button  onclick="addToCart('Necklace',6,'13.jpg')">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="14.jpg" alt=""width="300"height="300">
+    <center><p>HandBag</p> 
+$68</center>
+<button onclick="addToCart('HandBag',68,'14.jpg')">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="21.jpg" alt=""width="300"height="300">
+    <center><p>Leather Bands</p> 
+$12</center>
+<button onclick="addToCart('Leather Bands',12,'21.jpg')">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="26.jpg" alt=""width="300"height="300">
+    <center><p>Clips</p> 
+$8</center>
+<button onclick="addToCart('Clips',8,'26.jpg')">Add to cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+<center><p>Shades</p> 
+$20</center>
+<button onclick="addToCart('Shades',20,'https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')">Add to cart</button>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logout - Click Cart</title>
+
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to right, #f8f9fa, #e9ecef);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .logout-box {
+        background: #ffffff;
+        padding: 40px;
+        width: 380px;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .logout-box h2 {
+        margin-bottom: 15px;
+        color: #343a40;
+    }
+
+    .logout-box p {
+        color: #6c757d;
+        margin-bottom: 25px;
+    }
+
+    .btn {
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        font-size: 15px;
+        cursor: pointer;
+        margin: 5px;
+        width: 45%;
+    }
+
+    .logout-btn {
+        background-color: #dc3545;
+        color: white;
+    }
+
+    .logout-btn:hover {
+        background-color: #c82333;
+    }
+
+    .cancel-btn {
+        background-color: #28a745;
+        color: white;
+    }
+
+    .cancel-btn:hover {
+        background-color: #218838;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="logout-box">
+    <h2>Confirm Logout</h2>
+    <p>Are you sure you want to log out from your account?</p>
+
+    <button class="btn logout-btn" onclick="logoutUser()">Yes, Logout</button>
+    <button class="btn cancel-btn" onclick="goBack()">Cancel</button>
+</div>
+
+<script>
+function logoutUser() {
+    // Clear user session/cart data
+    sessionStorage.clear();
+    localStorage.removeItem("cart");
+    localStorage.removeItem("user");
+
+    alert("You have been logged out successfully!");
+
+    // Redirect to homepage or login page
+    window.location.href = "index.html";
+}
+
+function goBack() {
+    window.history.back();
+}
+</script>
+
+</body>
+</html>

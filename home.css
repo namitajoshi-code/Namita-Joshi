@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+    background-color: rgb(141, 224, 254);
+    justify-content: space-between;
+    height:50px ;
+    padding: 25px;   
+}
+nav,input
+{
+      height: 20px;
+}
+.nav-links{
+    display: flex;
+    gap: 40px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.container{
+display: flex;
+height: 100px;
+flex-direction: row;
+flex-wrap: wrap;
+gap: 1px;
+padding: 20px;
+}
+.product{
+    padding: 20px;
+    height: fit-content;
+    border: 3px solid black;
+    margin: 20px;   
+}
+.products,button{
+    background-color: rgb(222, 242, 157);
+    justify-content: center;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
